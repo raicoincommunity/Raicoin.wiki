@@ -8,10 +8,34 @@
 * linux: Ubuntu 18.04+, Debian 9+, Centos 8+
 
 # Prerequisites
-1. screen
+## 1. screen
 * Ubuntu/Debian:  
 ``` 
 sudo apt install screen  
 ```
+* CentOS
+```
+dnf install screen
+```
 # Installation and Usage
-1. 
+## 1. Create key pair
+```
+./rai_node --key_create --file=key.dat
+cd ~/Raicoin
+```
+_**Important===> backup the key.dat and remember the password.**_  
+## 2. Start Node
+```
+screen -S node
+./rai_node --daemon --key=key.dat
+#input password of the key.dat
+#press CTRL+a+d to leave screen and let the daemon running
+#use 'screen -r node' command to resume screen
+```
+## 3. Configure your account to receive node reward:
+```
+cd ~/Raicoin
+vi config.json
+# change 'reward_to' field to your own account which is created by rai_wallet.
+# stop rai_node and start it again to make the change effective.
+```
