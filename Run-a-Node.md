@@ -22,7 +22,7 @@ dnf install screen
 ```
 ./rai_node --key_create --file=key.dat
 cd ~/Raicoin
-pwd #where key.dat is stored
+pwd #print where key.dat is stored
 ```
 _**Important===> backup the key.dat and remember the password.**_  
 ## 2. Start Node
