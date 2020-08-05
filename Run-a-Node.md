@@ -17,6 +17,21 @@ sudo apt install screen
 ```
 dnf install screen
 ```
+## 2.UDP Tuning
+Increase OS UDP buffers to improve performance.
+* Ubuntu/Debian/CentOS
+```
+vi /etc/sysctl.conf
+
+#append the following lines at the end of sysctl.conf
+net.core.rmem_max=33554432
+net.core.rmem_default=33554432
+net.core.netdev_max_backlog=100000
+net.ipv4.udp_rmem_min=8388608
+
+#make the changes effective
+sysctl -p
+```
 # Installation and Usage
 ## 1. Create key pair
 ```
