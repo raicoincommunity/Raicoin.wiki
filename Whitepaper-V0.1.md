@@ -2,7 +2,7 @@
 <h1>Raicoin(RAI): a novel block-lattice coin and platform</h1>
 <hr />
 
-Raicoin is designed to be a crypto system with: high performance, low latency, fully decentralzed, easily extendable.
+Raicoin is designed to be a crypto system with: high performance, low latency, well decentralized, easily extendable.
 We introduce many new features to achieve these goals:
 
 1. **Block-lattice with Reward**  
@@ -19,8 +19,8 @@ But NANO and these similar coins do not have reward for nodes, most of coin hold
     * light nodes are designed to run on ramdisk/NVMe/SSD as election nodes, and full nodes run on HDD as backup nodes.
     * Rough IO performance on different device: 10k+ txs/s (ramdisk), 2k+ txs/s (NVMe), 1k txs/s(SSD), hundreds txs/s(HDD).
     
-4. **Bandwidth Saving**  
-election on block will be changed to election on fork, save up to 90% bandwidth cost.
+4. **Fullmesh Network & Bandwidth Saving**  
+We design a fullmesh network layer to optimize election algorithm, it will save up to 90% bandwidth cost. The fullmesh network is also used for fair proven airdrop.
 
 5. **Programmable**  
 More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features such as smart contract for the project. The system is also suitable for running various third-party apps.
