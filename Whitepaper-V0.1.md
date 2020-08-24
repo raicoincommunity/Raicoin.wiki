@@ -5,7 +5,7 @@
 Raicoin is designed to be a crypto system with: high performance, low latency, fully decentralzed, easily extendable.
 We introduce many new features to achieve these goals:
 
-1. **Block-lattice with Reward**: all nodes with election weight can earn reward.The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
+1. **Block-lattice with Reward**: all nodes with election weight can earn reward. The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
 But NANO and these similar coins do not have reward for nodes, most of coin holders have no incentives to run their own nodes, they just put coins in the exchange or set official nodes as their representatives. We can see only Binance Exchange it's self control more 20% NANO total supply (https://nanocean.org/top/ @2020/08/24). It is basically impossible to achieve decentralization without incentive.
 2. **Credit Secure Mechanism**:
    * Accounts destroy little amount coin to get credits from the network, than allowed to do (20 x credits) transactions every day(In a word, buy once for life).
