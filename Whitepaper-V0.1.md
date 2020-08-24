@@ -5,24 +5,28 @@
 Raicoin is designed to be a crypto system with: high performance, low latency, fully decentralzed, easily extendable.
 We introduce many new features to achieve these goals:
 
-1. **Block-lattice with Reward**: all nodes with election weight can earn reward. The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
+1. **Block-lattice with Reward**  
+All nodes with election weight can earn reward. The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
 But NANO and these similar coins do not have reward for nodes, most of coin holders have no incentive to run their own nodes, they just put coins in exchanges or set official nodes as their representatives. We can see only Binance Exchange itself controls more 20% NANO total supply (https://nanocean.org/top/ @2020/08/24). It is basically impossible to achieve decentralization without incentive.
-2. **Credit Secure Mechanism**:
+2. **Credit Secure Mechanism**  
    * Accounts destroy little amount coin to get credits from the network, than allowed to do (20 x credits) transactions every day(In a word, buy once for life).
    * Any account must have at least 1 credit when it is created.
    * The cost of credit will gradually decrease.
    * Transactions from accounts with high remaining percentage of allowed transactions will be processed first when the network is busy.
    
-3. **Achievable and Sustainable high performance**.
+3. **Achievable and Sustainable high performance**  
     * Two types of nodes are designed: light node and full node. light nodes can not only do pruning but also unpruning when needed.
     * light nodes are designed to run on ramdisk/NVMe/SSD as election nodes, and full nodes run on HDD as backup nodes.
     * Rough IO performance on different device: 10k+ txs/s (ramdisk), 2k+ txs/s (NVMe), 1k txs/s(SSD), hundreds txs/s(HDD).
     
-4. **Bandwidth Saving**: election on block will be changed to election on fork, save up to 90% bandwidth cost.
+4. **Bandwidth Saving**  
+election on block will be changed to election on fork, save up to 90% bandwidth cost.
 
-5. **Programmable**: More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features such as smart contract for the project. The system is also suitable for running various third-party apps.
+5. **Programmable**  
+More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features such as smart contract for the project. The system is also suitable for running various third-party apps.
 
-6. **Privacy**: coin mixer can be developed based on the Programmable feature. Third party will be happy to develop and run a mixer to get users and node reward. An official implementation may also be developed if necessary.
+6. **Privacy**  
+Coin mixer can be developed based on the Programmable feature. Third party will be happy to develop and run a mixer to get users and node reward. An official implementation may also be developed if necessary.
 
 7. **Account Types**  
 There are three kinds of accounts: Transaction, Airdrop, Representative. Transaction accounts are generated in wallet for normal use, these accounts are allowed to Send, Receive, Change Representative, or Increase Credit. Airdrop accounts are used to fulfill airdrop, these accounts are allowed to Receive, Change Representative, Destroy Self, the coins in airdrop accounts can't be spent. Representative accounts are running on nodes, equivalent to node account. 
