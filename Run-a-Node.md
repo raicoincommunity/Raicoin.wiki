@@ -48,12 +48,12 @@ screen -S node
 #press CTRL+a+d to leave screen and let the daemon running
 #use 'screen -r node' command to resume screen
 ```
-## 3. Configure your account to receive node reward:
+## 3. Configure your account to receive node reward
 ```
 cd ~/Raicoin
 vi config.json
 # change 'reward_to' field to your own account which is created by rai_wallet.
 # stop rai_node and start it again to make the change effective.
 ```
-## 4. Change your wallet account's representative to the node account:
+## 4. Change your wallet's representative to the node account
 In the rai_wallet app, click "Settings", enter the node account(shown when node start) and click "Change representative", done!
