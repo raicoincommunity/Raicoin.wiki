@@ -24,7 +24,7 @@ But NANO and these similar coins do not have reward for nodes, most of coin hold
 
 6. **Privacy**: coin mixer can be developed based on the Programmable feature. Third party will be happy to develop and run a mixer to get users and node reward. An official implementation may also be developed if necessary.
 
-7. **3 Account Types**  
+7. **Account Types**  
 There are three kinds of accounts: Transaction, Airdrop, Representative. Transaction accounts are generated in wallet for normal use, these accounts are allowed to Send, Receive, Change Representative, or Increase Credit. Airdrop accounts are used to fulfill airdrop, these accounts are allowed to Receive, Change Representative, Destroy Self, the coins in airdrop accounts can't be spent. Representative accounts are running on nodes, equivalent to node account. 
 
 8. **Distribution**
