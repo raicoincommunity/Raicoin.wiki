@@ -44,7 +44,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
                 
 9.  **Airdrop**
     * There are 10000 Airdrop accounts as genesis accounts, each of them have 1000 RAI coins that can't be spent. These accounts are running on rai_airdrop app automatically.  
-    * These airdrop accounts change their representatives every 24 hour. The choice is randomly and based on the total online time of the qualified nodes, that is, the higher online time, the higher probability to be chosen.
+    * These airdrop accounts change their representatives every 24 hour. The choice is randomly and based on the cumulative online time of the qualified nodes, that is, the higher online time, the higher probability to be chosen.
     * Airdrop will last 4 years, the approximate amounts by time:  
         1st quarter of 1st year: 7M,  
         2nd quarter of 1st year: 4M,  
