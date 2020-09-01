@@ -23,7 +23,7 @@ But NANO and those similar coins do not have reward for nodes, most of coin hold
 We design a fullmesh network layer to optimize election algorithm, it will save up to 90% bandwidth cost. The fullmesh network is also used for fair proven airdrop.
 
 5. **Programmable**  
-More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features such as smart contract for the project. The system is also suitable for running various third-party apps.
+More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features for the project. The system is also suitable for running various third-party apps.
 
 6. **Privacy**  
 Coin mixer can be developed based on the Programmable feature. Third party may be happy to develop and run a mixer to get users and node reward. An official implementation may also be developed if necessary.
