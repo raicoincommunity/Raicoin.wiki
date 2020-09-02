@@ -7,7 +7,7 @@ We introduce many new features to achieve these goals:
 
 1. **Block-lattice with Reward**  
 All nodes with election weight can earn reward. The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
-But NANO and those similar coins do not have reward for nodes, most of coin holders have no incentive to run their own nodes, they just put coins in exchanges or set official nodes as their representatives. We can see only Binance Exchange itself controls more than 20% NANO total supply (https://nanocean.org/top/ @2020/08/24). It is basically impossible to achieve decentralization without node incentive.
+But NANO and those similar coins do not have reward for nodes, most of coin holders have no incentive to run their own nodes, they just put coins in exchanges or set official nodes as their representatives. We can see only Binance Exchange itself controls more than 20% NANO total supply (https://nanocean.org/top/ @2020/08/24). It is basically impossible to achieve well decentralization without node incentive.
 2. **Credit Secure Mechanism**  
    * Accounts destroy little amount coin to get credits from the network, than allowed to do (20 x credits) transactions every day(In a word, buy once for life).
    * Any account must have at least 1 credit when it is created.
