@@ -77,7 +77,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
 10. **Developer Fund**: Donations and the airdrop that official invited nodes get.    
      
 **Roadmap**
-  * Sep. 2020: Mainnet & Key Features (✓)
+  * Sep. 2020: Mainnet & Key Features
   * Oct. 2020: Exchange List
   * Mar. 2021: Other Features
 
