@@ -77,8 +77,10 @@ The reward is transaction driven, that is any new block created by Airdrop accou
 10. **Developer Fund**: Donations and the airdrop that official invited nodes get.    
      
 **Roadmap**
-  * Beta release: March 31, 2020.
-  * Live release: August 1, 2020.
+  * Sep. 2020: Mainnet & Key Features (✓)
+  * Oct. 2020: Exchange List
+  * Mar. 2021: Other Features
+
     
 **Announcement**：https://bitcointalk.org/index.php?topic=5188094.0  
 **github repositories**: https://github.com/RaicoinCommunity  
