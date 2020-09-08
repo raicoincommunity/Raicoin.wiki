@@ -1,5 +1,5 @@
 <hr />
-<h1>Raicoin(RAI): a novel block-lattice coin and platform</h1>
+<h1>Raicoin(RAI): A Revolutionary Coin for Real Life & Daily Use</h1>
 <hr />
 
 Raicoin is designed for real life & daily use, it's a crypto system with: high performance, low latency, well decentralized, easily extendable. We introduce many novel designs to achieve these goals.
