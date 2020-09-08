@@ -2,8 +2,7 @@
 <h1>Raicoin(RAI): a novel block-lattice coin and platform</h1>
 <hr />
 
-Raicoin is designed to be a crypto system with: high performance, low latency, well decentralized, easily extendable.
-We introduce many new features to achieve these goals:
+Raicoin is designed for real life & daily use, it's a crypto system with: high performance, low latency, well decentralized, easily extendable. We introduce many novel designs to achieve these goals.
 
 1. **Block-lattice with Reward**  
 All nodes with election weight can earn reward. The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
