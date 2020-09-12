@@ -1,4 +1,4 @@
-# 1. Overview  
+# 1. Solutions
 There are 3 solutions to integrate Raicoin to your applications. Correspond to the number of your users: small, medium or large.  
 
 ## 1.1 Solution 1
@@ -16,7 +16,7 @@ It works as a reverse proxy, processes all SSL related things, then forward requ
 ## 2.2 rai_node
 It's Raicoin network's core application. These nodes implement raicoin protocol. See [How to run a node](https://github.com/raicoincommunity/Raicoin/wiki/Run-a-Node)
 ## 2.2 rai_wallet_rpc
-It's a Raicon wallet client with rpc apis to control it.
+It's a Raicoin wallet client with rpc apis to control it.
 ## 2.3 rai_wallet_server.py
 It's a python script, work as wallet server and load balancer.
 
