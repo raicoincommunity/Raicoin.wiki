@@ -14,4 +14,9 @@ There are 3 solutions to integrate Raicoin to your applications. Correspond to t
 ## 2.1 Nginx
 It works as a reverse proxy, processes all SSL related things, then forward requests to other **LOCAL** Raicoin's components. You can find more details here:[Nginx docs](https://nginx.org/en/docs/)  
 ## 2.2 rai_node
-It's Raicoin networks's core application. These nodes implement raicoin protocol. Click the link to see: [How to run a node](https://github.com/raicoincommunity/Raicoin/wiki/Run-a-Node)
+It's Raicoin network's core application. These nodes implement raicoin protocol. See [How to run a node](https://github.com/raicoincommunity/Raicoin/wiki/Run-a-Node)
+## 2.2 rai_wallet_rpc
+It's a Raicon wallet client with rpc apis to control it.
+## 2.3 rai_wallet_server.py
+It's a python script, work as wallet server and load balancer.
+
