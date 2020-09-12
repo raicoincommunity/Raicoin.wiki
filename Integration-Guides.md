@@ -1,2 +1,5 @@
 1. Overview
 There are 3 options, 
+![option 1](https://raicoin.org/assets/img/integration/o1.png)
+![option 2](https://raicoin.org/assets/img/integration/o2.png)
+![option 3](https://raicoin.org/assets/img/integration/o3.png)
