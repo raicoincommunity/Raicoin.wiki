@@ -1,2 +1,2 @@
-Source code for reference:
+Reference:
 https://github.com/raicoincommunity/Raicoin/blob/master/rai/node/rpc.cpp#L124
