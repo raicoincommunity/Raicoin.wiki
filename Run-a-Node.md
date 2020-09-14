@@ -40,7 +40,13 @@ cd ~/Raicoin
 pwd #print where key.dat is stored
 ```
 _**Important===> backup the key.dat and remember the password.**_  
-## 2. Start Node
+
+## 2. Create Config
+```
+./rai_node --config_create --forward_reward_to=#REPLACE WITH YOUR RAICOIN ACCOUNT CREATED BY rai_wallet.exe#
+```
+
+## 3. Start Node
 ```
 screen -S node
 ./rai_node --daemon --key=key.dat
@@ -48,12 +54,6 @@ screen -S node
 #press CTRL+a+d to leave screen and let the daemon running
 #use 'screen -r node' command to resume screen
 ```
-## 3. Configure your account to receive node reward
-```
-cd ~/Raicoin
-vi config.json
-# change 'reward_to' field to your own account which is created by rai_wallet.
-# stop rai_node and start it again to make the change effective.
-```
+
 ## 4. Change your wallet's representative to the node account
 In the rai_wallet app, click "Settings", enter the node account(shown when node start) and click "Change representative", done!
