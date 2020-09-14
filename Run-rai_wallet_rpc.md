@@ -41,7 +41,7 @@ _**Important===> backup the seed.dat and remember the password, you may need it 
 #rai_11nfiez6ubhgstcro88t8i3ucu9qze156tue5qg71fo3ghnoc1r8djbpnmqb
 ```
 ## 2. Change wallet server [optional]
-If you have own rai_wallet_server.py running, please change the wallet server.
+If you have [rai_wallet_server.py](https://github.com/raicoincommunity/Raicoin/wiki/Run-rai_wallet_server.py) running, please change the wallet server to your own.
 ```
 vi wallet_rpc_config.json 
 
@@ -57,7 +57,7 @@ vi wallet_rpc_config.json
     },
     "wallet": {
         "version": "1",
-        "server": "wss:\/\/server.raicoin.org",  **#CHANGE TO YOUR OWN WALLET SERVER** 
+        "server": "wss://YOUR-OWN-RAI-WALLET-SERVER.COM",  ###CHANGE TO YOUR OWN WALLET SERVER###
         "preconfigured_representatives": [
             "rai_391mam7h9gxedh3bg9ge44tmbt3c5mutott7ug99u6eqdouwgftzed1tz9i5"
         ]
@@ -68,5 +68,22 @@ vi wallet_rpc_config.json
     "receive_minimum": "1RAI",
     "rai_api_key": "C7E8857F7D88B5FFEF611C4D100CCC5B"
 }
+```
+## 3. Start rai_wallet_rpc
+In first run, you must specify the seed.dat to create the wallet and set up password:
+```
+screen -S rai_wallet_rpc
+./rai_wallet_rpc --key=seed.dat
+#Input the seed.dat's password you set in step 1
+#Set up password for the new wallet
+#Retype the wallet password
+
+#ctrl+a+d to leave screen, let rai_wallet_rpc running in the background
+screen -r rai_wallet_rpc #to resume the screen
+```
+Otherwise, just run without any parameters and enter the wallet password:
+```
+./rai_wallet_rpc
+#Input the wallet password
 ```
 
