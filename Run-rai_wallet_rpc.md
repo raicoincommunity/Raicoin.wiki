@@ -125,7 +125,7 @@ When rai_wallet_rpc finish any action on the account, it will POST the event mes
                    'to': 'rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m'},
     'success': ''}
 ```
- (1) 'notify': identifies the event name.  
+ (1) **notify**: identifies the event name.  
  (2) 'request': contains the original rpc request you sent previously.  
  (3) 'amount': specifies how many raw coins sent in decimal string, 1RAI = 10^9 raw.  
  (4) 'hash': the hash of the new block.
