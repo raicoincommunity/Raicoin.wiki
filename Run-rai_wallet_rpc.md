@@ -70,7 +70,7 @@ vi wallet_rpc_config.json
 }
 ```
 ## 3. Start rai_wallet_rpc
-In first run, you must specify the seed.dat to create the wallet and set up password for the wallet: 
+In first run, you must specify a seed.dat to create the wallet and set up password for it: 
 ```
 screen -S rai_wallet_rpc
 ./rai_wallet_rpc --key=seed.dat
