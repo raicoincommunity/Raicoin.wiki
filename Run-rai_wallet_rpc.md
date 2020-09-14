@@ -94,4 +94,36 @@ Otherwise, just run without any parameters and enter the wallet password:
 * The value of 'rai_api_key' can be found in wallet_rpc_config.json  
 [See details for wallet rpc APIs](https://github.com/raicoincommunity/Raicoin/wiki/Wallet-RPC)
 
+## 5. Process wallet events form rai_wallet_rpc
+When rai_wallet_rpc finish any action on the account, it will POST the event message to the callback_url you provide in the wallet_rpc_config.json. 
+* Receive event
+```
 
+```
+* Send event
+```
+{   'amount': '10000000000',
+    'amount_in_rai': '10 RAI',
+    'block': {   'account': 'rai_3bkdfk9id6acbqfma7iah4gahk6irhufaw4pkceitwe9ttgemubixqc7iemu',
+                 'balance': '797500000000',
+                 'counter': '1',
+                 'credit': '2',
+                 'extensions': [{'length': '10', 'type': 'note', 'value': '1392968668'}],
+                 'extensions_length': '14',
+                 'height': '57',
+                 'link': 'rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m',
+                 'opcode': 'send',
+                 'previous': 'B8E5A17F7BFAA00D507EF81927AC2F658711DF7587A657263B1F207452BA3540',
+                 'representative': 'rai_1nwbq4dzmo7oe8kzz6ox3bdp75n6chhfrd344yforc8bo4n9mbi66oswoac9',
+                 'signature': 'F7693A320F53CF7570E1B50BB01A4F2F38AAE1EB9CD9A4DABBF80CAE26DEB0FA97FFF452C27A47DA979B08C6FD54F999D53E2A2E3099A2509AF41CCB912BD309',
+                 'timestamp': '1600070356',
+                 'type': 'transaction'},
+    'hash': 'A29E0E532A6D0AC7784DE3075B27013603872A8FC01C3A5C46AC0C3E4C5D7AFB',
+    'notify': 'account_send',
+    'request': {   'action': 'account_send',
+                   'amount': '10000000000',
+                   'note': '1392968668',
+                   'timestamp': '1600070352',
+                   'to': 'rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m'},
+    'success': ''}
+```
