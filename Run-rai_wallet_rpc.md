@@ -32,8 +32,8 @@ _**Important===> backup the seed.dat and remember the password, you may need it 
 ```
 ./rai_wallet_rpc --config_create --callback_url=https://YOUR-APP-DOMAIN.COM/A-LONG-ENOUGH-SECURE-TOKEN --representative=#rai_***#
 
-#--callback_url=Your APP's access point for processing wallet events such as receive/send/credit
-#--representative=it's recommended to use your own node account as representative to achieve node reward,
+#**--callback_url**=Your APP's access point for processing wallet events such as receive/send/credit
+#**--representative**=it's recommended to use your own node account as representative to achieve node reward,
 #which is shown when the rai_node starts. Or you can use any of the official nodes below:
 #rai_391mam7h9gxedh3bg9ge44tmbt3c5mutott7ug99u6eqdouwgftzed1tz9i5
 #rai_3fbshbikq9w5pz8hpm4bcp1ugzamkqq8sqpch6qd4oy1bwrwdzjpj6fyhbio
