@@ -18,7 +18,7 @@ sudo apt install screen
 * CentOS
 ```
 dnf install screen  
-
+```
 # Installation and Usage
 ## 1. Create key pair
 ```
