@@ -8,7 +8,17 @@
 # RPC interfaces of raicoin_wallet_rpc
 
 ## 1. account_info
-
+Get account information.  
+**Request:**
+```
+{
+    "action":"account_info",  
+    "account":"rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m"  
+}
+```
+**Response:**
+```
+```
 ## 2. account_send
 Send coins to other.  
 **Request:**
