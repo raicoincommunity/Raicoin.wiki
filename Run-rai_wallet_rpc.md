@@ -19,3 +19,12 @@ sudo apt install screen
 ```
 dnf install screen
 
+# Installation and Usage
+## 1. Create key pair
+```
+./rai_wallet_rpc --key_create --file=seed.dat
+#Input password
+#Retype passowrd
+```
+_**Important===> backup the seed.dat and remember the password, you may need it to restore your wallet**_  
+
