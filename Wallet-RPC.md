@@ -92,7 +92,7 @@ or
 }
 ```
 ## 3. block_query
-Query block details.
+Query block details.  
 **Request:**  
 ```
 {  
@@ -124,7 +124,13 @@ Query block details.
     "ack": "block_query"
 }
 ```
-
+Or
+```
+{
+    "status": "miss",
+    "ack": "block_query"
+}
+```
 
 ## 4. current_account
 Get the working account in the wallet, in current version only one account is allowed.  
