@@ -124,8 +124,8 @@ When rai_wallet_rpc finish any action on the account, it will POST the event mes
                    'to': 'rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m'},
     'success': ''}
 ```
-- 1. The 'notify' field identifies the event name
-- 2. 'request' field contains the original rpc request you sent previously, amount field specifies how many raw coins sent,
+    - 1. The 'notify' field identifies the event name
+    - 2. 'request' field contains the original rpc request you sent previously, amount field specifies how many raw coins sent,
 
 * Receive event
 ```
