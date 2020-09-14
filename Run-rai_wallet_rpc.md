@@ -87,3 +87,10 @@ Otherwise, just run without any parameters and enter the wallet password:
 #Input the wallet password
 ```
 
+## 4. Send rpc requests to control wallet
+* Only POST requests are allowed.
+* The data format should be JSON object.
+* All requests should contain a 'rai_api_key' field for authorization. You can set it in the http header or put it directly in JSON object.
+* The value of 'rai_api_key' can be found in wallet_rpc_config.json
+
+
