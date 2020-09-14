@@ -77,6 +77,7 @@ Send coins to other.
 }
 ```
 **Response:**
+The state "success" just means the request is accepted, you need to check the processed result in callback message.
 ```
 {
     "success": "",
