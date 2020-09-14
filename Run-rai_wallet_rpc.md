@@ -41,7 +41,7 @@ _**Important===> backup the seed.dat and remember the password, you may need it 
 #rai_11nfiez6ubhgstcro88t8i3ucu9qze156tue5qg71fo3ghnoc1r8djbpnmqb
 ```
 ## 2. Change wallet server [optional]
-If you have own rai_wallet_server.py running, please change 
+If you have own rai_wallet_server.py running, please change the wallet server.
 ```
 vi wallet_rpc_config.json 
 
