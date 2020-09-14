@@ -96,10 +96,7 @@ Otherwise, just run without any parameters and enter the wallet password:
 
 ## 5. Process wallet events form rai_wallet_rpc
 When rai_wallet_rpc finish any action on the account, it will POST the event message to the callback_url you provide in the wallet_rpc_config.json. 
-* Receive event
-```
 
-```
 * Send event
 ```
 {   'amount': '10000000000',
@@ -126,4 +123,42 @@ When rai_wallet_rpc finish any action on the account, it will POST the event mes
                    'timestamp': '1600070352',
                    'to': 'rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m'},
     'success': ''}
+```
+
+* Receive event
+```
+    {   'amount': '30000000000',
+    'amount_in_rai': '30 RAI',
+    'block': {   'account': 'rai_3bkdfk9id6acbqfma7iah4gahk6irhufaw4pkceitwe9ttgemubixqc7iemu',
+                 'balance': '847500000000',
+                 'counter': '3',
+                 'credit': '2',
+                 'extensions': '',
+                 'extensions_length': '0',
+                 'height': '59',
+                 'link': '0E527BA98FD30923396A40266494CE1BE984F6BDA41C4D022DB37CDA747B5A03',
+                 'opcode': 'receive',
+                 'previous': '02357F23DD2244F6B55CAC7AC9C117347A43ECFAC35E8909F51B8DDFF34D90E6',
+                 'representative': 'rai_1nwbq4dzmo7oe8kzz6ox3bdp75n6chhfrd344yforc8bo4n9mbi66oswoac9',
+                 'signature': '16B4ADEF878163FA8200CAB8C12819435257091E3853193EA01ECA4F0BBC023A30ED4ECCCED0F126BF04853BB5D79447D52151FD26CC6B018B42B7FCDB930500',
+                 'timestamp': '1600071141',
+                 'type': 'transaction'},
+    'hash': 'EE664793FE5D660A28585AC0F84232F435AE9BA94F7C0B215FBE14BD5F88E83F',
+    'notify': 'account_receive',
+    'source_block': {   'account': 'rai_3wiuzumk8nkgknkaze1grhrcid33xr4g85p6d91pjurq1es3cz3qbq3znr4c',
+                        'balance': '2934105527252094',
+                        'counter': '9',
+                        'credit': '25',
+                        'extensions': [{'length': '16', 'type': 'sub_account', 'value': 'your_app_user_id'}],
+                        'extensions_length': '20',
+                        'height': '1542',
+                        'link': 'rai_3bkdfk9id6acbqfma7iah4gahk6irhufaw4pkceitwe9ttgemubixqc7iemu',
+                        'opcode': 'send',
+                        'previous': '71ED8566AED79B32E3D86FBCB5170831AEBF2C67729A452F1AC38CFE2D1EF99D',
+                        'representative': 'rai_16zh585frh9umq1ts4kzfs3uxiyynt5pheyg8frnjou9n8566fsw8ro3bwpb',
+                        'signature': '00C848AB8F4685E1E4DACE6463090D0F485687B25E418329B2F5814721829009C9871CAA9BD2BF1AA8B7A03CD290BB05CC21C077686735A57D4CC1AE9DACFA06',
+                        'timestamp': '1600071135',
+                        'type': 'transaction'},
+    'success': ''}
+
 ```
