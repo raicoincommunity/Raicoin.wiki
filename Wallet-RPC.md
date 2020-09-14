@@ -76,7 +76,7 @@ Send coins to other.
     "note": "will be wrote into block, optional"  
 }
 ```
-**Response:**
+**Response:**  
 The state "success" just means the request is accepted, you need to check the processed result in callback message.
 ```
 {
