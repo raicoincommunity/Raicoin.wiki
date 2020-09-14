@@ -14,7 +14,8 @@ Send coins to other.
 **Request:**
 ```
 {  
-    "action": "account_send", 'amount': '100000000000000',  
+    "action": "account_send",  
+    "amount": "100000000000000",  
     "to": "rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m",  
     "note": "will be wrote into block, optional"  
 }
