@@ -170,9 +170,9 @@ When rai_wallet_rpc finish any action on the account, it will POST the event mes
 ```
  (1) **notify**: identifies the event name.  
  (2) **amount**: specifies how many raw coins received in decimal string, 1RAI = 10^9 raw.  
- (3) **hash**: the hash of the block.
- (4) **block**: details of the receive block.
- (5) **source_block**: the source block is where the block is receiving coins from, it's a block of the sender's account. It's recommended to use 'sub_account' extension field to carry the user id in your app. In this case, you don’t need to manage a lot of Raicoin accounts for your users. Users send coins to you in the address format: rai_*your-only-raicoin-account*_*user-id-in-your-system*
+ (3) **hash**: the hash of the block.  
+ (4) **block**: details of the receive block.  
+ (5) **source_block**: the source block is where the block is receiving coins from, it's a block of the sender's account. It's recommended to use 'sub_account' extension field to carry the user id in your app. In this case, you don’t need to manage a lot of Raicoin accounts for your users. Users send coins to you in the address format: rai_*your-only-raicoin-account*_*user-id-in-your-system*.  
 
 * Error event
 ```
