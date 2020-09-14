@@ -30,6 +30,8 @@ sudo pip3 install -U aiohttp
 ## 1. Configure .env file
 ```
 vi .env
+
+#.env file begin
 DEBUG=0
 
 NODE_URL=http://127.0.0.1:7176
@@ -42,4 +44,20 @@ CALLBACK_WHITELIST=127.0.0.1, 127.0.0.2, 127.0.0.3
 
 # if use cloudflare.com CDN as frontend, set to 1
 USE_CLOUDFLARE=0
+```
+
+## 2. Change node's config
+```
+vi ~/Raicoin/config.json
+
+#enable rpc
+#set callback_url to the format: http://127.0.0.1:7178/callback/{CALLBACK_TOKEN} or https://your-raicoin-server.com/callback/{CALLBACK_TOKEN}
+#stop and restart node to make change effective
+```
+
+## 3. Start rai_wallet_server.py
+```
+screen -S server
+python3 rai_wallet_server.py --host 127.0.0.1 -p 7178
+ctrl+a+d #to leave screen
 ```
