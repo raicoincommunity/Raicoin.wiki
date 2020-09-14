@@ -112,7 +112,8 @@ When rai_wallet_rpc finish any action on the account, it will POST the event mes
                  'opcode': 'send',
                  'previous': 'B8E5A17F7BFAA00D507EF81927AC2F658711DF7587A657263B1F207452BA3540',
                  'representative': 'rai_1nwbq4dzmo7oe8kzz6ox3bdp75n6chhfrd344yforc8bo4n9mbi66oswoac9',
-                 'signature': 'F7693A320F53CF7570E1B50BB01A4F2F38AAE1EB9CD9A4DABBF80CAE26DEB0FA97'  'FFF452C27A47DA979B08C6FD54F999D53E2A2E3099A2509AF41CCB912BD309',
+                 'signature': 'F7693A320F53CF7570E1B50BB01A4F2F38AAE1EB9CD9A4DABBF80CAE26DEB0FA97' 
+                              'FFF452C27A47DA979B08C6FD54F999D53E2A2E3099A2509AF41CCB912BD309',
                  'timestamp': '1600070356',
                  'type': 'transaction'},
     'hash': 'A29E0E532A6D0AC7784DE3075B27013603872A8FC01C3A5C46AC0C3E4C5D7AFB',
@@ -124,9 +125,9 @@ When rai_wallet_rpc finish any action on the account, it will POST the event mes
                    'to': 'rai_1ikz4dmpt8m63hnt69b81977nsdozzsfgd7nd67oknnbsunkhmffm1sdox9m'},
     'success': ''}
 ```
-(1) The 'notify' field identifies the event name.
-(2) The 'request' field contains the original rpc request you sent previously.
-(3) The 'amount' field specifies how many raw coins sent in decimal string.
+ (1) The 'notify' field identifies the event name.  
+ (2) The 'request' field contains the original rpc request you sent previously.  
+ (3) The 'amount' field specifies how many raw coins sent in decimal string.  
 
 * Receive event
 ```
