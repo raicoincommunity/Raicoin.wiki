@@ -51,7 +51,8 @@ USE_CLOUDFLARE=0
 vi ~/Raicoin/config.json
 
 #enable rpc
-#set callback_url to the format: http://127.0.0.1:7178/callback/{CALLBACK_TOKEN} or https://your-raicoin-server.com/callback/{CALLBACK_TOKEN}
+#set callback_url to the format: http://127.0.0.1:7178/callback/{CALLBACK_TOKEN}  
+#or https://your-raicoin-server.com/callback/{CALLBACK_TOKEN}
 #stop and restart node to make change effective
 ```
 
