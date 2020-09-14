@@ -26,3 +26,20 @@ sudo pip3 install -U python-dotenv
 sudo pip3 install -U uvloop
 sudo pip3 install -U aiohttp
 ```
+# Installation and Usage
+## 1. Configure .env file
+```
+vi .env
+DEBUG=0
+
+NODE_URL=http://127.0.0.1:7176
+
+#Created by 'python3 rai_wallet_server.py -t' and replace it here
+CALLBACK_TOKEN=7K29Sg-2Gp3e4kUE8f1Yiar4ROsLxF_FVwN0iWGDJVs
+
+# the node IPs
+CALLBACK_WHITELIST=127.0.0.1, 127.0.0.2, 127.0.0.3
+
+# if use cloudflare.com CDN as frontend, set to 1
+USE_CLOUDFLARE=0
+```
