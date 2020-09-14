@@ -16,7 +16,7 @@ It works as a reverse proxy, processes all SSL related things, then forward requ
 ## 2.2 rai_node
 It's Raicoin network's core application. These nodes implement raicoin protocol. See [How to run a node](https://github.com/raicoincommunity/Raicoin/wiki/Run-a-Node)
 ## 2.2 rai_wallet_rpc
-It's a Raicoin wallet client with rpc apis to control it.
+It's a Raicoin wallet client with rpc apis to control it. See [How to run rai_wallet_rpc](https://github.com/raicoincommunity/Raicoin/wiki/Run-rai_wallet_rpc)
 ## 2.3 rai_wallet_server.py
 It's a python script, work as wallet server and load balancer.
 
