@@ -10,7 +10,7 @@
 ## 1. account_info
 
 ## 2. account_send
-Send coins to other.
+Send coins to other.  
 **Request:**
 ```
 {  
