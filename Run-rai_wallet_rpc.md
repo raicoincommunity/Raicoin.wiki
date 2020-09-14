@@ -94,7 +94,7 @@ Otherwise, just run without any parameters and enter the wallet password:
 * The value of 'rai_api_key' can be found in wallet_rpc_config.json  
 [See details for wallet rpc APIs](https://github.com/raicoincommunity/Raicoin/wiki/Wallet-RPC)
 
-## 5. Process wallet events form rai_wallet_rpc
+## 5. Process wallet events from rai_wallet_rpc
 When rai_wallet_rpc finish any action on the account, it will POST the event message to the callback_url you provide in the wallet_rpc_config.json. 
 
 * Send event
