@@ -17,7 +17,8 @@ sudo apt install screen
 ```
 * CentOS
 ```
-dnf install screen  
+dnf install screen
+```
 ## 2. python libs  
 ```
 sudo pip3 install -U pip
