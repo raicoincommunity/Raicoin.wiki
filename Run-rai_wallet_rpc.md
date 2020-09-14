@@ -32,12 +32,41 @@ _**Important===> backup the seed.dat and remember the password, you may need it 
 ```
 ./rai_wallet_rpc --config_create --callback_url=https://YOUR-APP-DOMAIN.COM/A-LONG-ENOUGH-SECURE-TOKEN --representative=#rai_***#
 
-#**--callback_url**=Your APP's access point for processing wallet events such as receive/send/credit
-#**--representative**=it's recommended to use your own node account as representative to achieve node reward,
+#--callback_url=Your APP's access point for processing wallet events such as receive/send/credit
+#--representative=it's recommended to use your own node account as representative to achieve node reward,
 #which is shown when the rai_node starts. Or you can use any of the official nodes below:
 #rai_391mam7h9gxedh3bg9ge44tmbt3c5mutott7ug99u6eqdouwgftzed1tz9i5
 #rai_3fbshbikq9w5pz8hpm4bcp1ugzamkqq8sqpch6qd4oy1bwrwdzjpj6fyhbio
 #rai_1pypba9m6biy44zhdw8csa5imd3aaw6w6nbhh58zijf4hrgfres44ate77ug
 #rai_11nfiez6ubhgstcro88t8i3ucu9qze156tue5qg71fo3ghnoc1r8djbpnmqb
+```
+## 2. Change wallet server [optional]
+If you have own rai_wallet_server.py running, please change 
+```
+vi wallet_rpc_config.json 
+
+{
+    "version": "1",
+    "rpc": {
+        "address": "0.0.0.0",
+        "port": "7177",
+        "enable_control": "true",
+        "whitelist": [
+            "127.0.0.1"
+        ]
+    },
+    "wallet": {
+        "version": "1",
+        "server": "wss:\/\/server.raicoin.org",  **#CHANGE TO YOUR OWN WALLET SERVER** 
+        "preconfigured_representatives": [
+            "rai_391mam7h9gxedh3bg9ge44tmbt3c5mutott7ug99u6eqdouwgftzed1tz9i5"
+        ]
+    },
+    "callback_url": "http:\/\/127.0.0.1\/callback",
+    "auto_credit": "true",
+    "auto_receive": "true",
+    "receive_minimum": "1RAI",
+    "rai_api_key": "C7E8857F7D88B5FFEF611C4D100CCC5B"
+}
 ```
 
