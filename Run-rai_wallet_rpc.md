@@ -92,5 +92,6 @@ Otherwise, just run without any parameters and enter the wallet password:
 * The data format should be JSON object.
 * All requests should contain a 'rai_api_key' field for authorization. You can set it in the http header or put it directly in JSON object.
 * The value of 'rai_api_key' can be found in wallet_rpc_config.json
+[See details for wallet rpc APIs](https://github.com/raicoincommunity/Raicoin/wiki/Wallet-RPC)
 
 
