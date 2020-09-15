@@ -146,7 +146,20 @@ Get the working account in the wallet, in current version only one account is al
 }
 ```
 
-## 4. status
-
+## 5. status
+Get the wallet status.
+**Request:**  
+```
+{"action":"status"}
+```
+**Response:**
+```
+{
+    "actions": "0",
+    "requests": "0",
+    "synced": "true",
+    "ack": "status"
+}
+```
 # Reference:
 https://github.com/raicoincommunity/Raicoin/blob/master/rai/rai_wallet_rpc/wallet_rpc.cpp#L178
