@@ -147,7 +147,7 @@ Get the working account in the wallet, in current version only one account is al
 ```
 
 ## 5. status
-Get the wallet status.
+Get the wallet status.  
 **Request:**  
 ```
 {"action":"status"}
