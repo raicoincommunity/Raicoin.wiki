@@ -17,7 +17,7 @@ But NANO and those similar coins do not have reward for nodes, most of coin hold
 3. **Achievable and Sustainable high performance**  
     * Two types of nodes are designed: light node and full node. light nodes can not only do pruning but also unpruning when needed.
     * light nodes are designed to run on ramdisk/NVMe/SSD as election nodes, and full nodes run on HDD as backup nodes.
-    * Rough performance on different device: 200k+ tx/s (ramdisk), 2k+ tx/s (NVMe), 1k tx/s (SSD), hundreds txs/s (HDD).
+    * Rough performance on different device: 200k+ tx/s (ramdisk), 2k+ tx/s (NVMe), 1k tx/s (SSD), 100 tx/s (HDD).
     
 4. **Fullmesh Network & Bandwidth Saving**  
 We design a fullmesh network layer to optimize election algorithm, it will save up to 90% bandwidth cost. The fullmesh network is also used for fair proven airdrop.
