@@ -32,6 +32,14 @@ net.ipv4.udp_rmem_min=8388608
 #make the changes effective
 sysctl -p
 ```
+## 3. Check system time
+The rai_node needs the system clock to be correct, you can use 'date' command to check it.  
+```
+date
+Sat Oct 10 13:55:49 UTC 2020
+```
+Most Linux systems have time synchronization built in and activated by default. If your system has a incorrect time, please set up time synchronization manually. 
+
 # Installation and Usage
 ## 1. Create key pair
 ```
