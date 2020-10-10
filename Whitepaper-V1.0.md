@@ -78,7 +78,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
 **Roadmap**
   * Sep. 2020: Mainnet & Key Features
   * Oct. 2020: Exchange List
-  * Mar. 2021: Other Features
+  * Mar. 2021: Other Features (pruning, light node, extensions)
 
     
 **Announcement**：https://bitcointalk.org/index.php?topic=5188094.0  
