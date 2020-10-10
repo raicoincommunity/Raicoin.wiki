@@ -33,7 +33,7 @@ net.ipv4.udp_rmem_min=8388608
 sysctl -p
 ```
 ## 3. Check system time
-The rai_node needs the system clock to be accurate (±16 seconds), you can use 'date' command to check it and compare with https://time.is .  
+The rai_node needs the system clock to be accurate (±16 seconds), you can use 'date' command to check it and compare with https://time.is.  
 ```
 date
 Sat Oct 10 13:55:49 UTC 2020
