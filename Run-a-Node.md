@@ -38,7 +38,7 @@ The rai_node needs the system clock to be accurate (±16 seconds), you can use '
 date
 Sat Oct 10 13:55:49 UTC 2020
 ```
-Most Linux systems have time synchronization built in and activated by default. If your system has a incorrect time, please set up time synchronization manually. 
+Most Linux systems have time synchronization built in and activated by default. If your system time is incorrect, please set up time synchronization manually. 
 
 # Installation and Usage
 ## 1. Create key pair
