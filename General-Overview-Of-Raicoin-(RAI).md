@@ -1,6 +1,3 @@
-# General Overview Of Raicoin (RAI)
-
-
 ## 1. What is Raicoin?
 Raicoin is a brand new block lattice chain designed for real life and daily use. it's a crypto system with high performance, low latency, well decentralized and easily extendable.
 
