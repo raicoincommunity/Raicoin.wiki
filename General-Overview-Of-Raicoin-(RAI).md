@@ -1,4 +1,4 @@
-                              # General Overview Of Raicoin (RAI)
+# General Overview Of Raicoin (RAI)
 
 
 ## 1. What is Raicoin?
