@@ -16,7 +16,11 @@ Raicoin is a brand new block lattice chain designed for real life and daily use.
 
 (7) **Fullmesh Network & Bandwidth Saving:** We designed a fullmesh network layer for Raicoin's DDPOS System, it will save up to **90%** bandwidth cost than typical block lattice network. The fullmesh network is also used for fair proven airdrop.
 
-(8) **Programmable:** More than **50%** of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features (**such as RAI20 token&swap**) for the project. The system is also suitable for running various third-party apps (**such as coin mixer, p2p instant message, fair proven lottery...**).
+(8) **Issue Token in 10 Seconds:** Users can create their RAI20 tokens by just some clicks, without any code skill (in developing).
+
+(9) **Automatically Swappable:** All those tokens created on the platform will be automatically swappable with each other.
+
+(10) **Programmable:** More than **50%** of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features for the project. The system is also suitable for running various third-party apps (**such as DEX, coin mixer, p2p instant message, fair proven lottery...**).
 
 ## 3. Account Types
 There are three kinds of accounts: Transaction, Airdrop, Representative. Transaction accounts are generated in wallet for normal use, these accounts are allowed to Send, Receive, Change Representative, Increase Credit. Airdrop accounts are used to fulfill airdrop, these accounts are allowed to Receive, Change Representative, Destroy Self, the coins in airdrop accounts can't be spent. Representative accounts are running on nodes, equivalent to node account.
