@@ -2,7 +2,7 @@
 Raicoin is a brand new block lattice chain designed for real life and daily use. it's a crypto system with high performance, low latency, well decentralized and easily extendable.
 
 ## 2. Unique/Key Features
-(1) **Confirm In 1 Second:** We designed a novel **Distributed Confirmation System** for Raicoin. Ensure that all transactions can be confirmed within 1 second even when high network load.
+(1) **Confirm In 1 Second:** We designed a novel **Distributed DPOS (DDPOS)** for Raicoin. Ensure that all transactions can be confirmed within 1 second even when high network load.
 
 (2) **Super High Performance:** The performance on high end hardware (64 cores CPU/RAM Disk/10Gbps Network) is about **300K TPS**, even on **cheap VPS** (such as $6/month vultr.com VPS) the performance can be **2K+ TPS**.
 
