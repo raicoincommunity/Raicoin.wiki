@@ -18,7 +18,7 @@ Raicoin is a brand new block lattice chain designed for real life and daily use.
 
 (8) **Issue Token in 10 Seconds:** Users can create their RAI20 tokens by just some clicks, without any code skill (in developing).
 
-(9) **Automatically Swappable:** All those RAI20 tokens will be automatically swappable with each other (in developing).
+(9) **Automatically Swappable:** All those RAI20 tokens will be automatically swappable on the chain with each other (in developing).
 
 (10) **Programmable:** More than **50%** of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features for the project. The system is also suitable for running various third-party apps (**such as DEX, coin mixer, p2p instant message, fair proven lottery...**).
 
