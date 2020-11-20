@@ -2,7 +2,7 @@
 Raicoin is a brand new block lattice chain designed for real life and daily use. it's a crypto system with high performance, low latency, well decentralized and easily extendable.
 
 ## 2. Unique/Key Features
-(1) **Distributed DPOS (DDPOS):** We designed the novel DDPOS algorithm for Raicoin, make it **Infinitely Scalable and High Efficiency**.
+(1) **Distributed DPoS (DDPoS):** We designed the novel DDPoS algorithm for Raicoin, make it **Infinitely Scalable and High Efficiency**.
 
 (2) **Confirm In 1 Second:** Transactions can be confirmed within 1 second even when high network load.
 
