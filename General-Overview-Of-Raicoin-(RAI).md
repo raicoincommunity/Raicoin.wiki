@@ -14,7 +14,7 @@ Raicoin is a brand new block lattice chain designed for real life and daily use.
 
 (6) **Pay Once Fee For Life:** Raicoin introduces a **Credit Secure System**, accounts need to spend little amount coin to get credits from the network, than allowed to do (20 x credits) transactions every day. Transactions from accounts with high remaining percentage of allowed transactions will be processed first when the network is busy.
 
-(7) **Fullmesh Network & Bandwidth Saving:** We designed a fullmesh network layer for Raicoin's DDPOS System, it will save up to **90%** bandwidth cost than typical block lattice network. The fullmesh network is also used for fair proven airdrop.
+(7) **Fullmesh Network & Bandwidth Saving:** We designed a fullmesh network layer for Raicoin's DDPoS System, it will save up to **90%** bandwidth cost than typical block lattice network. The fullmesh network is also used for fair proven airdrop.
 
 (8) **Issue Token in 10 Seconds:** Users can create their RAI20 tokens by just some clicks, without any code skill (in developing).
 
