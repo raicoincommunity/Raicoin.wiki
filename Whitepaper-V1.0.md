@@ -15,7 +15,7 @@ But NANO and those similar coins do not have reward for nodes, most of coin hold
    * Transactions from accounts with high remaining percentage of allowed transactions will be processed first when the network is busy.
    
 3. **Achievable and Sustainable high performance**  
-    * Two types of nodes are designed: light node and full node. light nodes can not only do pruning but also unpruning when needed.
+    * Two types of nodes are designed: light node and full node. light nodes can do not only pruning but also unpruning when needed.
     * light nodes are designed to run on ramdisk/NVMe/SSD as election nodes, and full nodes run on HDD as backup nodes.
     * Rough performance on different device: 200k+ tx/s (ramdisk), 2k+ tx/s (NVMe), 1k tx/s (SSD), 100 tx/s (HDD).
     
