@@ -32,7 +32,7 @@ We designed the unique DDPoS consensus algorithm for Raicoin, make it **Infinite
 We design a fullmesh network layer for the DDPos system, it will save up to 90% bandwidth cost. The fullmesh network is also used for fair proven airdrop.
 
 6. **Programmable**  
-More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features for the project. The system is also suitable for running various third-party apps.
+** More than **50%** of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features for the project (**such as RAI20 token&swap**). The system is also suitable for running various third-party apps (**such as DEX, coin mixer, p2p instant message, fair proven lottery...**).
 
 7. **Privacy**  
 Coin mixer can be developed based on the Programmable feature. Third party may be happy to develop and run a mixer to get users and node reward. An official implementation may also be developed if necessary.
@@ -85,9 +85,10 @@ The reward is transaction driven, that is any new block created by Airdrop accou
 11. **Developer Fund**: Donations and the airdrop that official invited nodes get.    
      
 **Roadmap**
-  * Sep. 2020: Mainnet & Key Features
-  * Oct. 2020: Exchange List
-  * Mar. 2021: Other Features (pruning, light node, extensions)
+  * Sep. 2020: Mainnet & Key Features ✅
+  * Oct. 2020: Exchange List ✅
+  * Dec. 2020: Account alias and verification
+  * Mar. 2021: RAI20 token and swap
 
     
 **Announcement**：https://bitcointalk.org/index.php?topic=5188094.0  
