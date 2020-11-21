@@ -4,7 +4,7 @@
 
 Raicoin is designed for real life & daily use, it's a crypto system with: high performance, low latency, well decentralized, easily extendable. We introduce many novel designs to achieve these goals.
 
-1. **Block-lattice with Reward**  
+1. **Block-lattice with Staking Reward**  
 All nodes with election weight can earn reward. The block-lattice idea is first introduced by NANO, by the amazing technique, transaction latency is reduced to less than 1 second.
 But NANO and those similar coins do not have reward for nodes, most of coin holders have no incentive to run their own nodes, they just put coins in exchanges or set official nodes as their representatives. We can see only Binance Exchange itself controls more than 20% NANO total supply (https://nanocean.org/top/ @2020/08/24). It is basically impossible to achieve well decentralization without node incentive.  
   Another reason Raicoin introduces reward is we need it to motivate third parties to develop various extensions.
