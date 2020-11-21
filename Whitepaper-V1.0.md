@@ -14,7 +14,7 @@ We designed the unique DDPoS consensus algorithm for Raicoin, make it **Infinite
     * By default, nodes accept the first arriving block.
     * Then only nodes related to the block, which is from its delegators or subscribers, try to confirm the blocks by inquiring to all other nodes if the block accepted or forked.
     * If fork not found, then done.
-    * If fork found, the fork will be broadcast, then all nodes will do a election to decide the winner.
+    * If fork found, the fork will be broadcast to whole network, then all nodes will do a election to decide the winner.
     * If forks from an account exceed the limit, the account will be treated as an attacker and the network will restrict it up to 90 days to make new transactions.
 
 3. **Credit Secure Mechanism**  
