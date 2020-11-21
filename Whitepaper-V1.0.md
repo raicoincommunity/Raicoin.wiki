@@ -29,7 +29,7 @@ We designed the unique DDPoS consensus algorithm for Raicoin, make it **Infinite
     * Rough performance on different device: 200k+ tx/s (ramdisk), 2k+ tx/s (NVMe), 1k tx/s (SSD), 100 tx/s (HDD).
     
 5. **Fullmesh Network & Bandwidth Saving**  
-We design a fullmesh network layer to optimize election algorithm, it will save up to 90% bandwidth cost. The fullmesh network is also used for fair proven airdrop.
+We design a fullmesh network layer for the DDPos system, it will save up to 90% bandwidth cost. The fullmesh network is also used for fair proven airdrop.
 
 6. **Programmable**  
 More than 50% of the block content can be programed by the upper layer services and third party apps. By this feature, we can easily add new features for the project. The system is also suitable for running various third-party apps.
