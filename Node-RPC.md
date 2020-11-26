@@ -5,7 +5,7 @@ curl -d '{"action":"account_forks", "account":"rai_1zg7f3fz58ytiiw86tfyx7xtnqy1r
 curl -d '{"action":"account_info", "account":""}' http://127.0.0.1:7176
 curl -d '{"action":"block_count"}' http://127.0.0.1:7176
 curl -d '{"action":"block_dump_on"}' http://127.0.0.1:7176
-curl -d '{"action":"block_dump_on", "root":"confirm", "account":"140.238.203.59"}' http://127.0.0.1:7176
+curl -d '{"action":"block_dump_on", "root":"confirm", "account":""}' http://127.0.0.1:7176
 curl -d '{"action":"block_dump"}' http://127.0.0.1:7176
 curl -d '{"action":"block_dump_off"}' http://127.0.0.1:7176
 curl -d '{"action":"block_processor_status"}' http://127.0.0.1:7176
