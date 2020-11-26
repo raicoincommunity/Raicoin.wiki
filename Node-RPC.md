@@ -1,7 +1,7 @@
 ```
 curl -d '{"action":"node_account"}' http://127.0.0.1:7176
 curl -d '{"action":"account_count"}' http://127.0.0.1:7176
-curl -d '{"action":"account_forks", "account":"rai_1zg7f3fz58ytiiw86tfyx7xtnqy1rm7tt7e3peswhysc5dgxca1trfs5hukf"}' http://127.0.0.1:7176
+curl -d '{"action":"account_forks", "account":""}' http://127.0.0.1:7176
 curl -d '{"action":"account_info", "account":""}' http://127.0.0.1:7176
 curl -d '{"action":"block_count"}' http://127.0.0.1:7176
 curl -d '{"action":"block_dump_on"}' http://127.0.0.1:7176
@@ -9,7 +9,7 @@ curl -d '{"action":"block_dump_on", "root":"confirm", "account":""}' http://127.
 curl -d '{"action":"block_dump"}' http://127.0.0.1:7176
 curl -d '{"action":"block_dump_off"}' http://127.0.0.1:7176
 curl -d '{"action":"block_processor_status"}' http://127.0.0.1:7176
-curl -d '{"action":"block_query", "hash":"880E7F1483A2C6EF88D22EBCFB7E3EC2BFDC956125A1CFEFEBA47E2213B627CF", "raw":""}' http://127.0.0.1:7176
+curl -d '{"action":"block_query", "hash":"", "raw":""}' http://127.0.0.1:7176
 curl -d '{"action":"bootstrap_status"}' http://127.0.0.1:7176
 curl -d '{"action":"confirm_manager_status"}' http://127.0.0.1:7176
 curl -d '{"action":"delegator_list", "count": 10}' http://127.0.0.1:7176
