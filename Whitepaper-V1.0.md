@@ -52,10 +52,10 @@ The reward is transaction driven, that is any new block created by Airdrop accou
         from 5th year: about 5% coins.
                 
 10.  **Airdrop**  
-  * There are 10000 Airdrop accounts as genesis accounts, each of them have 1000 RAI coins that can't be spent. These accounts are running on rai_airdrop app automatically.  
-  * These airdrop accounts change their representatives every 24 hour. The choice is randomly and based on the cumulative online time of the qualified nodes, that is, the higher online time, the higher probability to be chosen.  
-  * Because the Raicoin network is a full mesh network, every node connects with each other, so all participants can count and get same result of the whole network's online statistics, then check it with the actual airdrops to verify fairness.  
-  * Airdrop will last 4 years, the approximate amounts by time:  
+    * There are 10000 Airdrop accounts as genesis accounts, each of them have 1000 RAI coins that can't be spent. These accounts are running on rai_airdrop app automatically.  
+    * These airdrop accounts change their representatives every 24 hour. The choice is randomly and based on the cumulative online time of the qualified nodes, that is, the higher online time, the higher probability to be chosen.  
+    * Because the Raicoin network is a full mesh network, every node connects with each other, so all participants can count and get same result of the whole network's online statistics, then check it with the actual airdrops to verify fairness.  
+    * Airdrop will last 4 years, the approximate amounts by time:  
         1st quarter of 1st year: 7M,  
         2nd quarter of 1st year: 4M,  
         3rd quarter of 1st year: 3M,  
@@ -63,10 +63,10 @@ The reward is transaction driven, that is any new block created by Airdrop accou
         2nd year: 5M,  
         3rd year: 2M,  
         4th year: 1M.  
-  * To anti sybil attack, in the first 2 quarters, only invited nodes can get airdrop. And after then all nodes can get airdrop.  
-  * How to get invitations?  
-        * To be active github contributors for the project.  
-        * By donation, the minimum amounts of BTC/NANO for an invitation are as follows(UTC time):  
+    * To anti sybil attack, in the first 2 quarters, only invited nodes can get airdrop. And after then all nodes can get airdrop.  
+    * How to get invitations?  
+         * To be active github contributors for the project.  
+         * By donation, the minimum amounts of BTC/NANO for an invitation are as follows(UTC time):  
             Sep. 2019: 0.001BTC/10NANO  
             Oct. 2019: 0.005BTC/50NANO  
             Nov. 2019: 0.01BTC/100NANO  
@@ -80,7 +80,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
             July 2020: 0.09BTC/900NANO  
             Aug. 2020: 0.1BTC/1000NANO  
             After then: 0.2BTC/2000NANO  
-   * There will be 16 official invited nodes: 8 light nodes, 8 full nodes. 
+     * There will be 16 official invited nodes: 8 light nodes, 8 full nodes. 
      
 11. **Developer Fund**: Donations and the airdrop that official invited nodes get.    
      
