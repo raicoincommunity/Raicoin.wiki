@@ -11,11 +11,11 @@ But NANO and those similar coins do not have reward for nodes, most of coin hold
 
 2. **Distributed DPoS (DDPoS)**  
 We designed the unique DDPoS consensus algorithm for Raicoin, make it **Infinitely Scalable and High Efficiency**. How the DDPoS works?
-  * By default, nodes accept the first arriving block.
-  * Then only nodes related to the block, which is from its delegators or subscribers, try to confirm the blocks by inquiring to all other nodes if the block accepted or forked.
-  * If fork not found, then done.
-  * If fork found, the fork will be broadcast to whole network, then all nodes will do a election to decide the winner.
-  * If forks from an account exceed the limit, the account will be treated as an attacker and the network will restrict it up to 90 days to make new transactions.
+    * By default, nodes accept the first arriving block.
+    * Then only nodes related to the block, which is from its delegators or subscribers, try to confirm the blocks by inquiring to all other nodes if the block accepted or forked.
+    * If fork not found, then done.
+    * If fork found, the fork will be broadcast to whole network, then all nodes will do a election to decide the winner.
+    * If forks from an account exceed the limit, the account will be treated as an attacker and the network will restrict it up to 90 days to make new transactions.
 
 3. **Credit Secure Mechanism**  
    * Accounts destroy little amount coin to get credits from the network, than allowed to do (20 x credits) transactions every day(In a word, buy once for life).
