@@ -85,11 +85,11 @@ The reward is transaction driven, that is any new block created by Airdrop accou
 11. **Developer Fund**: Donations and the airdrop that official invited nodes get.    
      
 **Roadmap**
-    * Sep. 2020: Mainnet & Key Features ✅
-    * Oct. 2020: Exchange List ✅
-    * Dec. 2020: Account alias and verification
-    * Mar. 2021: RAI20 token and swap
-    * Jun. 2021: Pruning and light node
+   * Sep. 2020: Mainnet & Key Features ✅
+   * Oct. 2020: Exchange List ✅
+   * Dec. 2020: Account alias and verification
+   * Mar. 2021: RAI20 token and swap
+   * Jun. 2021: Pruning and light node
 
     
 **Announcement**：https://bitcointalk.org/index.php?topic=5188094.0  
