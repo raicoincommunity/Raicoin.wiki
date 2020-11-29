@@ -51,7 +51,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
         4th year: 10M,
         from 5th year: about 5% coins.
                 
-10.  **Airdrop**
+10.  **Airdrop**  
     * There are 10000 Airdrop accounts as genesis accounts, each of them have 1000 RAI coins that can't be spent. These accounts are running on rai_airdrop app automatically.  
     * These airdrop accounts change their representatives every 24 hour. The choice is randomly and based on the cumulative online time of the qualified nodes, that is, the higher online time, the higher probability to be chosen.  
     * Because the Raicoin network is a full mesh network, every node connects with each other, so all participants can count and get same result of the whole network's online statistics, then check it with the actual airdrops to verify fairness.
