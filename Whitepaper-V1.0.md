@@ -62,10 +62,10 @@ The reward is transaction driven, that is any new block created by Airdrop accou
         4th quarter of 1st year: 2M,  
         2nd year: 5M,  
         3rd year: 2M,  
-        4th year: 1M.
+        4th year: 1M.  
     * To anti sybil attack, in the first 2 quarters, only invited nodes can get airdrop. And after then all nodes can get airdrop.
-    * How to get invitations?
-        * To be active github contributors for the project.
+    * How to get invitations?  
+        * To be active github contributors for the project.  
         * By donation, the minimum amounts of BTC/NANO for an invitation are as follows(UTC time):  
             Sep. 2019: 0.001BTC/10NANO  
             Oct. 2019: 0.005BTC/50NANO  
