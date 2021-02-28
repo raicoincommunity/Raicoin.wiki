@@ -51,7 +51,7 @@ _**Important===> backup the key.dat and remember the password.**_
 
 ## 2. Create Config
 ```
-./rai_node --config_create --forward_reward_to=#REPLACE WITH YOUR RAICOIN ACCOUNT CREATED BY rai_wallet.exe#
+./rai_node --config_create --forward_reward_to=#REPLACE WITH YOUR RAICOIN ACCOUNT CREATED BY https://raiwallet.org#
 ```
 
 ## 3. Start Node
@@ -64,4 +64,4 @@ screen -S node
 ```
 
 ## 4. Change your wallet's representative to the node account
-In the rai_wallet app, click "Settings", enter the node account(shown when node start) and click "Change representative", done!
+When your account receives at least 1 RAI, then click "Settings-->Account Settings", enter the node account(shown when the node starts) in "New Representative" field and click "CHANGE REPRESENTATIVE", done!
