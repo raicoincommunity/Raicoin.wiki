@@ -62,6 +62,7 @@ screen -S node
 #press CTRL+a+d to leave screen and let the daemon running
 #use 'screen -r node' command to resume screen
 ```
+Record your node account shown when the node starts.
 
-## 4. Change your wallet's representative to the node account
-When your account receives at least 1 RAI, then click "Settings-->Account Settings", enter the node account(shown when the node starts) in "New Representative" field and click "CHANGE REPRESENTATIVE", done!
+## 4. Maximize your revenue [optional but recommended]
+Change your wallet's representative to your node account to get extra reward. When your wallet receives first reward (typically 72 hours later), then click "Settings-->Account Settings", enter the node account(shown in step 3) in "New Representative" field and click "CHANGE REPRESENTATIVE", done!
