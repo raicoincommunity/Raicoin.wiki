@@ -26,6 +26,8 @@ vi /etc/sysctl.conf
 #append the following lines at the end of sysctl.conf
 net.core.rmem_max=33554432
 net.core.rmem_default=33554432
+net.core.wmem_max=33554432
+net.core.wmem_default=8388608
 net.core.netdev_max_backlog=100000
 net.ipv4.udp_rmem_min=8388608
 
