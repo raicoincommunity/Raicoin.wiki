@@ -88,7 +88,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
    * Sep. 2020: Mainnet & Key Features ✅
    * Oct. 2020: Exchange List ✅
    * Jan. 2021: Web wallet ✅
-   * Mar. 2021: Account alias and verification
+   * Apr. 2021: Account alias and verification
    * June. 2021: RAI20 token and swap
    * Sept. 2021: Pruning and light node
 
