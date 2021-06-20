@@ -91,7 +91,7 @@ The reward is transaction driven, that is any new block created by Airdrop accou
    * May. 2021: BEP20 RAI and bridge to binance smart chain ✅
    * Jul. 2021: Account alias and verification
    * Oct. 2021: RAI20 token and swap
-   * Oct. 2022: Cross chain
+   * Mar. 2022: Cross chain
    * Jun. 2022: Pruning and light node
 
     
