@@ -94,14 +94,14 @@ or
 ## 3. block_query
 Query block details.  
 **Request:**  
-(1)
+(1) by hash
 ```
 {  
 "action":"block_query",  
 "hash":"EE664793FE5D660A28585AC0F84232F435AE9BA94F7C0B215FBE14BD5F88E83F"  
 }  
 ```
-(2)
+(2) by block height
 ```
 {  
 "action":"block_query",  
