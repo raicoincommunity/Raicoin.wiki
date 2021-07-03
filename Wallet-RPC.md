@@ -105,7 +105,7 @@ Query block details.
 ```
 {  
 "action":"block_query",  
-"height":"10"  
+"height":"59"  
 }  
 ```
 
