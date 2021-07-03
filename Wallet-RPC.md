@@ -94,12 +94,21 @@ or
 ## 3. block_query
 Query block details.  
 **Request:**  
+(1)
 ```
 {  
 "action":"block_query",  
 "hash":"EE664793FE5D660A28585AC0F84232F435AE9BA94F7C0B215FBE14BD5F88E83F"  
 }  
 ```
+(2)
+```
+{  
+"action":"block_query",  
+"height":"10"  
+}  
+```
+
 **Response:**  
 ```
     {   'amount': '30000000000',
@@ -119,6 +128,7 @@ Query block details.
                  'timestamp': '1600071141',
                  'type': 'transaction'},
     'hash': 'EE664793FE5D660A28585AC0F84232F435AE9BA94F7C0B215FBE14BD5F88E83F',
+    'successor': '0000000000000000000000000000000000000000000000000000000000000000',
     'notify': 'account_receive',
     'source_block': {   'account': 'rai_3wiuzumk8nkgknkaze1grhrcid33xr4g85p6d91pjurq1es3cz3qbq3znr4c',
                         'balance': '2934105527252094',
