@@ -90,8 +90,9 @@ The reward is transaction driven, that is any new block created by Airdrop accou
    * Jan. 2021: Web wallet ✅
    * May. 2021: BEP20 RAI and bridge to binance smart chain ✅
    * Jul. 2021: Pancakeswap LP reward, free faucet ✅
-   * Aug. 2021: Account alias and verification, custom wallet server
-   * Oct. 2021: RAI20 token and swap
+   * Aug. 2021: dApp framework ✅
+   * Oct. 2021: Account alias and verification, sub-account ✅
+   * Dec. 2021: RAI20 token and swap, custom wallet server
    * Mar. 2022: Cross chain
    * Jun. 2022: Pruning and light node
 
